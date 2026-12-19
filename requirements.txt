@@ -1,0 +1,7 @@
+opencv-python
+numpy
+scipy
+av            # HDR(아이폰) 영상 읽기 + H.264 고화질 저장
+# 선택: 학습된 YOLO 가중치(--weights) 사용 시
+# torch torchvision (CUDA 12.8: --index-url https://download.pytorch.org/whl/cu128)
+# ultralytics
