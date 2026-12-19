@@ -1,0 +1,81 @@
+{
+  "ref_frame": 41,
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "rois": {
+    "table": [
+      [
+        0,
+        0
+      ],
+      [
+        756,
+        0
+      ],
+      [
+        756,
+        1920
+      ],
+      [
+        0,
+        1920
+      ]
+    ],
+    "exit": [
+      [
+        756,
+        0
+      ],
+      [
+        1080,
+        0
+      ],
+      [
+        1080,
+        1920
+      ],
+      [
+        756,
+        1920
+      ]
+    ]
+  },
+  "count_line": [
+    [
+      756,
+      0
+    ],
+    [
+      756,
+      1920
+    ]
+  ],
+  "count_to": "exit",
+  "params": {
+    "MIN_AREA": 8000,
+    "MAX_AREA": 80000,
+    "TRACK_GATE": 300,
+    "DIFF_THRESH": 50,
+    "DIFF_THRESH_LOW": 35,
+    "BODY_OPEN": 71,
+    "STAB_MODEL": "similarity",
+    "FEATURE_MASK_Y": 0,
+    "GAIN_COMP": 1,
+    "TRACK_MAX_EDGE_FRAC": 0.85,
+    "FEATURE_ENHANCE": 1,
+    "MIN_TEXTURE": 4.5,
+    "MIN_BRIGHT": 200,
+    "MIN_SIZE_FRAC": 0.85,
+    "BODY_REFINE": 40
+  },
+  "calibration": {
+    "pouch_length_mm": 175,
+    "pouch_length_px": 785
+  },
+  "bg_range": [
+    30,
+    53
+  ]
+}

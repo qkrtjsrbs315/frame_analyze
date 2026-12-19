@@ -1,0 +1,70 @@
+{
+  "ref_frame": 30,
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "rois": {
+    "table": [
+      [
+        200,
+        0
+      ],
+      [
+        1920,
+        0
+      ],
+      [
+        1920,
+        1080
+      ],
+      [
+        200,
+        1080
+      ]
+    ],
+    "exit": [
+      [
+        0,
+        0
+      ],
+      [
+        200,
+        0
+      ],
+      [
+        200,
+        1080
+      ],
+      [
+        0,
+        1080
+      ]
+    ]
+  },
+  "count_line": [
+    [
+      200,
+      0
+    ],
+    [
+      200,
+      1080
+    ]
+  ],
+  "count_to": "exit",
+  "params": {
+    "MIN_AREA": 8000,
+    "MAX_AREA": 80000,
+    "TRACK_GATE": 300,
+    "DIFF_THRESH": 25,
+    "DIFF_THRESH_LOW": 12,
+    "BODY_OPEN": 41,
+    "STAB_MODEL": "similarity",
+    "FEATURE_MASK_Y": 0,
+    "FEATURE_ENHANCE": 1
+  },
+  "calibration": {
+    "pouch_length_mm": 175
+  }
+}
